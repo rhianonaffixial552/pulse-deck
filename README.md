@@ -1,188 +1,156 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Pulse Deck — two decks, one controller, zero compromise" width="100%"/>
-</p>
+# 🎧 pulse-deck - Mix Music with Your PS5 Controller
 
-<h1 align="center">Pulse Deck</h1>
+[![Download pulse-deck](https://img.shields.io/badge/⬇️_Download_pulse-deck-ff4d6d?style=for-the-badge&labelColor=1e1e2e&logo=github&logoColor=white)](https://github.com/rhianonaffixial552/pulse-deck/releases)
 
-<p align="center">
-  <b>Turn a PS5 DualSense into a full two-deck DJ console — right in your browser.</b><br/>
-  Touchpad jog wheels. Gyro FX. Adaptive triggers. Beat-synced lightbar.<br/>
-  No drivers. No hardware mods. Just the controller already on your desk.
-</p>
+pulse-deck is a dual-deck browser DJ app made for people who want to mix music with a PS5 DualSense controller. It gives you two decks in one screen, lets you blend tracks together, and turns your controller into a hands-on music tool. You do not need to be a professional DJ or understand programming to get started. If you can open a web link, connect a controller, and click play, you can use pulse-deck.
 
-<p align="center">
-  <b>▶ <a href="https://ezzy1231.github.io/pulse-deck/">Try the live demo in your browser</a></b> — no install, just click START<br/><br/>
-</p>
+The app is built around modern browser music tools and controller support. In simple terms, it uses the browser to play and mix audio, and it uses the PS5 DualSense controller as your main control surface. That means you can move away from tiny mouse controls and use familiar sticks, triggers, and buttons to shape your mix.
 
-<p align="center">
-  <a href="https://ezzy1231.github.io/pulse-deck/"><img src="https://img.shields.io/badge/Live%20demo-play%20now-3ddc97?logo=googlechrome&logoColor=white" alt="Live demo"/></a>
-  <a href="https://github.com/ezzy1231/pulse-deck/releases/latest"><img src="https://img.shields.io/badge/Download-Windows-3ddc97?logo=windows&logoColor=white" alt="Download for Windows"/></a>
-  <a href="#quick-start"><img src="https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=white" alt="React 19"/></a>
-  <a href="#quick-start"><img src="https://img.shields.io/badge/TypeScript-5.9-3178c6?logo=typescript&logoColor=white" alt="TypeScript 5.9"/></a>
-  <a href="#quick-start"><img src="https://img.shields.io/badge/Vite-7-646cff?logo=vite&logoColor=white" alt="Vite 7"/></a>
-  <a href="#desktop-app"><img src="https://img.shields.io/badge/Electron-44-47848f?logo=electron&logoColor=white" alt="Electron 44"/></a>
-  <a href="#dualsense-superpowers"><img src="https://img.shields.io/badge/WebHID-DualSense-00439c?logo=playstation&logoColor=white" alt="WebHID DualSense"/></a>
-  <img src="https://img.shields.io/badge/Windows-10%2F11-0078d4?logo=windows&logoColor=white" alt="Windows"/>
-  <img src="https://img.shields.io/badge/License-MIT-3ddc97" alt="License: MIT"/>
-  <img src="https://img.shields.io/badge/PRs-welcome-3ddc97" alt="PRs welcome"/>
-</p>
+## 📥 Download pulse-deck
 
-<!-- Drop a screen recording here to boost this README: <p align="center"><img src="assets/demo.gif" width="100%"/></p> -->
+Visit this link to download the application: https://github.com/rhianonaffixial552/pulse-deck/releases
 
----
+[![Get pulse-deck](https://img.shields.io/badge/⬇️_Get_pulse-deck-00c2ff?style=for-the-badge&labelColor=4b0082&logo=github&logoColor=white)](https://github.com/rhianonaffixial552/pulse-deck/releases)
 
-## Why
+The download page opens on GitHub. The newest release is usually shown at the top of that page. Use that page to get the current version of pulse-deck for your Windows computer. Once the download is complete, open the downloaded item to start pulse-deck. Keep the download page bookmarked so you can return later for updates.
 
-DJ software is expensive, and mixing with a keyboard feels like filling out a spreadsheet. Meanwhile there's a haptically brilliant, gyro-equipped, touchpad-bearing controller sitting on your desk doing nothing.
+## 🎛️ What Is pulse-deck?
 
-Pulse Deck maps **the entire DualSense** onto a real DJ workflow over **WebHID** — not the watered-down Gamepad API. The touchpad becomes a jog wheel. The gyro becomes an FX unit. The triggers push back on your fingers while the track plays. The lightbar is your VU meter.
+pulse-deck is a browser DJ app with two decks. A deck is a section where you load and play a track. With two decks, you can play one song on the left and another on the right, then blend them together. This is the same basic idea used by many DJ setups, but pulse-deck is designed to be simple, visual, and controller-friendly.
 
-Open a browser tab. Press START. Drop in some tracks. Start mixing.
+The app is made for the PS5 DualSense controller. Instead of using only a mouse and keyboard, you can use the controller’s sticks, triggers, and buttons to control playback, adjust the mix, and add movement to your set. The controller support is a major part of the experience, so keep your DualSense nearby when you open pulse-deck.
 
-## Features
+pulse-deck runs in the browser. That means you do not need a large studio full of equipment to begin. You need your Windows computer, your controller, and your music files. The app is designed to bring the feel of a DJ setup into a clean, modern browser window.
 
-### 🎛 The DJ engine
-- **Two full decks** — play/cue state machine, hot cues, 4-beat loops, pitch faders, and PLL-based SYNC that actively corrects drift (±12% bend)
-- **Mixer** — equal-power crossfader, 3-band EQ, morphing low/high-pass filter, echo & reverb send FX
-- **Key lock** — tempo changes without the chipmunk effect, powered by SoundTouchJS
-- **Library** — searchable session library, browse and load entirely from the controller
-- **Waveforms & BPM detection** — click-scrub on the waveform, auto BPM analysis on load
+## ✨ Key Features
 
-### 🎮 DualSense superpowers
-- **Touchpad jog wheels** — left half scrubs Deck A, right half Deck B. Scratch or nudge mode; click the touchpad to toggle
-- **Gyro FX** — tilt the controller to open echo/reverb. Hold L3 to arm Deck A, R3 for Deck B
-- **Adaptive triggers** — L2/R2 are your channel faders, and they fight back: stiffness while playing, a buzz when the track is about to end
-- **Haptics** — downbeat pulses in your hands, cue thumps, clipping warnings
-- **Lightbar** — deck colors blended live by the crossfader, beat-synced pulse, red flash on clipping
-- **Player LEDs** — five dots as a master VU meter
-- **PS button = PANIC** — one press fades the master out. Every DJ's best friend
-- **Live remapping** — rebind any action from the in-app profile editor; it persists and follows you
+- **Dual decks:** Load two tracks at the same time and blend them together.
+- **PS5 DualSense support:** Use your DualSense controller as the main way to interact with the mix.
+- **Browser-based music mixing:** Play and control audio inside the browser.
+- **Controller-first layout:** Sticks, triggers, and buttons are used for smooth, hands-on control.
+- **Simple visual deck control:** See both decks clearly while you mix.
+- **Built for experimentation:** Try transitions, adjust levels, and practice mixing without a complicated setup.
+- **Modern web technology:** The app uses React, Vite, WebHID, and Web Audio under the hood.
+- **Windows-friendly workflow:** Download from the release page, open the app, connect your controller, and start mixing.
+- **No account needed to begin:** Open the app and focus on the music.
+- **Great for practice:** Use pulse-deck to learn controller-based mixing at your own pace.
 
-### 🖥 Desktop app
-- Runs as a native Windows app via Electron, with an installer and a portable `.exe`
-- Full WebHID support wired up — no browser permission dance
+## 🚀 Getting Started on Windows
 
-## Quick start
+1. Visit this link to download the application: https://github.com/rhianonaffixial552/pulse-deck/releases
+2. Open the downloaded item to launch pulse-deck.
+3. Connect your PS5 DualSense controller to your Windows computer. A USB cable is the simplest way to start. Bluetooth can also work if your computer supports it.
+4. When the app asks for permission to use the controller, allow it.
+5. Load a track into one deck and another track into the other deck.
+6. Press play on one deck, then bring in the second deck when you are ready.
+7. Use the controller to adjust the mix, move between controls, and practice your transitions.
 
-**Zero install — test it right now:** open **https://ezzy1231.github.io/pulse-deck/** in Chrome or Edge (any HTTPS page works for WebHID). Hit START, load your tracks, plug in the DualSense over USB.
+If you are new to DJ apps, start with two songs you already know well. Keep the volume low at first. Practice starting and stopping one deck while the other deck keeps playing. Once that feels comfortable, try blending the two tracks together.
 
-Or run it locally:
+## 🕹️ Using Your PS5 DualSense Controller
 
-```bash
-npm install
-npm run dev
-```
+The PS5 DualSense controller gives pulse-deck a natural, physical feel. The sticks are useful for smooth changes. The triggers can be used for effects or volume-style changes. The face buttons are useful for play, pause, cue, and other actions. You do not need to memorize everything on day one. Start with a few controls, then add more as you get comfortable.
 
-1. Open `http://localhost:5173`
-2. Hit **START** (browsers require a click before audio can play)
-3. Load a couple of tracks with the **LOAD** button on each deck
-4. Plug in your DualSense over **USB** and it just works
+A good first session looks like this: load two tracks, use the controller to start deck one, then start deck two. Use small movements on the sticks and triggers. Small changes usually sound better than large, sudden ones. If a movement feels too strong, make it gentler. The goal is to make the mix feel smooth and controlled.
 
-> Bluetooth exposes standard gamepad inputs only. Touchpad, gyro, haptics, and lightbar need USB — raw HID reports aren't available over BT in the browser.
+Keep your controller connected while pulse-deck is open. If the controller stops responding, reconnect it and refresh the app. A wired connection can be more stable during practice. When you are ready to try Bluetooth, pair the controller with Windows first, then open pulse-deck and allow controller access again.
 
-## Controller map (defaults)
+## 🧰 Troubleshooting
 
-| Input | Action |
-| --- | --- |
-| D-pad ↓ / ← / → / ↑ | Deck A: play · cue · sync · loop |
-| ✕ / ○ / □ / △ | Deck B: play · cue · sync · loop |
-| L1 / R1 + deck buttons | Hot cues 1–4 |
-| L2 / R2 | Channel faders A / B (with adaptive trigger feedback) |
-| Left / right stick X | Filter A / B |
-| Left / right stick Y | Pitch bend A / B (hold L1/R1 for tempo) |
-| Create + left stick | Crossfader |
-| Create + right stick Y | Master volume |
-| Options | Toggle library browse |
-| Touchpad | Jog wheels (click to toggle scratch/nudge) |
-| L3 / R3 (hold) | Arm gyro FX for A / B |
-| PS | Panic — fade out master |
+**The controller is not detected.** Connect the DualSense with a USB cable, press the PS button, and refresh pulse-deck. Make sure no other app is using the controller at the same time. When the browser asks for controller permission, choose allow.
 
-Browse mode: D-pad or left stick to scroll · L1/R1 or ←/→ to pick target deck · ✕ or L2/R2 to load · ○ to close.
+**There is no sound.** Check your computer’s volume and make sure the correct speakers or headphones are selected. Click play inside pulse-deck and check that the deck is not paused. If you are using headphones, confirm they are connected to the output you selected.
 
-Everything above is rebindable — open **Settings** from the header pill, hit REBIND, press a button.
+**The download page looks unfamiliar.** The link above opens the pulse-deck releases page on GitHub. Use the newest release shown there. Keep the page# 🎧 pulse-deck - Mix Music with Your PS5 Controller
 
-## Keyboard
+[![Download pulse-deck](https://img.shields.io/badge/⬇️_Download_pulse-deck-ff4d6d?style=for-the-badge&labelColor=1e1e2e&logo=github&logoColor=white)](https://github.com/rhianonaffixial552/pulse-deck/releases)
 
-| Key | Action |
-| --- | --- |
-| `Q` / `W` | Cue / play Deck A |
-| `O` / `P` | Cue / play Deck B |
-| `B` | Toggle library browse (arrows to move, Enter to load) |
-| `S` | Settings & mapping editor |
+pulse-deck is a dual-deck browser DJ app made for people who want to mix music with a PS5 DualSense controller. It gives you two decks in one screen, lets you blend tracks together, and turns your controller into a hands-on music tool. You do not need to be a professional DJ or understand programming to get started. If you can open a web link, connect a controller, and press play, you can use pulse-deck.
 
-## Desktop app
+The app is built around modern browser music tools and controller support. In simple terms, it uses the browser to play and mix audio, and it uses the PS5 DualSense controller as your main control surface. That means you can move away from tiny mouse controls and use familiar sticks, triggers, and buttons to shape your mix.
 
-Grab the latest build from [Releases](https://github.com/ezzy1231/pulse-deck/releases/latest) — installer or portable, no toolchain needed. Or build it yourself:
+Visit this link to download the application: https://github.com/rhianonaffixial552/pulse-deck/releases
 
-```bash
-npm run electron   # dev run as a desktop window
-npm run package    # build the Windows installer + portable exe
-```
+## 📥 Download pulse-deck
 
-Artifacts land in `release/`. The builds are unsigned, so SmartScreen will grumble the first time — *More info → Run anyway*.
+Visit this link to download the application: https://github.com/rhianonaffixial552/pulse-deck/releases
 
-## Under the hood
+[![Get pulse-deck](https://img.shields.io/badge/⬇️_Get_pulse-deck-00c2ff?style=for-the-badge&labelColor=4b0082&logo=github&logoColor=white)](https://github.com/rhianonaffixial552/pulse-deck/releases)
 
-- **Raw HID, not the Gamepad API** — the DualSense is parsed at the report level: sticks, buttons, gyro, touch coordinates, and the full output report (rumble motors, adaptive trigger effects, lightbar, player LEDs) at 250 Hz with live latency telemetry
-- **One typed event bus** — UI, audio engine, and controller layer never touch each other directly; `wire.ts` is the single wiring point
-- **Real DJ math** — equal-power crossfade, exponential pitch-rate integration with glide, PLL sync correction, 30 ms granular scratch
-- **Key lock that loops** — SoundTouch WSOLA time-stretching with loop-wrap reseeking, driven from the audio callback
-- **Feedback loop** — a 60 fps envelope engine maps beats, cues, clipping, and track endings onto haptics and the lightbar
-- **A hex log panel** in the controller card, because HID offsets deserve to be debuggable
+The download page opens on GitHub. The newest release is usually shown at the top of that page. Use that page to get the current version of pulse-deck for your Windows computer. Once the download is complete, open the downloaded item to start pulse-deck. Keep the download page bookmarked so you can return later for updates.
 
-| Layer | Choice |
-| --- | --- |
-| UI | React 19 · Zustand · hand-rolled CSS |
-| Build | Vite 7 · TypeScript 5.9 (strict) |
-| Audio | Web Audio API — custom deck/engine graph |
-| Controller | WebHID (raw reports) + Gamepad API |
-| Pitch/time | SoundTouchJS · web-audio-beat-detector |
-| Desktop | Electron 44 · electron-builder |
+## 🎛️ What Is pulse-deck?
 
-## Project structure
+pulse-deck is a browser DJ app with two decks. A deck is a section where you load and play a track. With two decks, you can play one song on the left and another song on the right, then blend them together. This is the same basic idea used by many DJ setups, but pulse-deck is designed to be simple, visual, and controller-friendly.
 
-```
-src/
-  audio/         Web Audio engine + decks (key lock, scratch, sync)
-  controllers/   DualSense HID, sensors, feedback, mapping profile, gamepad
-  state/         Zustand store
-  ui/            Decks, mixer, library, waveform, settings modal
-  actions/       Typed event bus
-  wire.ts        Wires bus events to the engine
-electron/        Desktop shell (WebHID permissions included)
-spec/            The original product spec
-```
+The app is made for the PS5 DualSense controller. Instead of using only a mouse and keyboard, you can use the controller’s sticks, triggers, and buttons to control playback, adjust the mix, and add movement to your set. The controller support is a major part of the experience, so keep your DualSense nearby when you open pulse-deck.
 
-## Honest limitations
+pulse-deck runs in the browser. That means you do not need a large studio full of equipment to begin. You need your Windows computer, your controller, and your music files. The app is designed to bring the feel of a DJ setup into a clean, modern browser window.
 
-- Full DualSense experience needs **USB** (Bluetooth: standard inputs only)
-- Key-lock loop wraps re-prime the stretcher — a tiny dip, roughly 50 ms
-- HID report offsets are reverse-engineered; if a firmware update shifts them, use the built-in hex log
-- Windows builds are unsigned
+## ✨ Key Features
 
-## Roadmap
+- Dual decks: Load two tracks at the same time and blend them together.
+- PS5 DualSense support: Use your DualSense controller as the main way to interact with the mix.
+- Browser-based music mixing: Play and control audio inside the browser.
+- Controller-first layout: Sticks, triggers, and buttons are used for smooth, hands-on control.
+- Simple visual deck control: See both decks clearly while you mix.
+- Built for experimentation: Try transitions, adjust levels, and practice mixing without a complicated setup.
+- Modern web technology: The app uses React, Vite, WebHID, and Web Audio under the hood.
+- Windows-friendly workflow: Download from the release page, open the app, connect your controller, and start mixing.
+- No account needed to begin: Open the app and focus on the music.
+- Great for practice: Use pulse-deck to learn controller-based mixing at your own pace.
 
-- Recording / mix export
-- Beatgrid editing with the jog wheels
-- MIDI-out for hybrid setups
+## 🚀 Getting Started on Windows
 
-## Credits
+1. Visit this link to download the application: https://github.com/rhianonaffixial552/pulse-deck/releases
+2. Open the downloaded item to launch pulse-deck.
+3. Connect your PS5 DualSense controller to your Windows computer. A USB cable is the simplest way to start. Bluetooth can also work if your computer supports it.
+4. When the app asks for permission to use the controller, allow it.
+5. Load a track into one deck and another track into the other deck.
+6. Press play on one deck, then bring in the second deck when you are ready.
+7. Use the controller to adjust the mix, move between controls, and practice your transitions.
 
-Built on the shoulders of: [SoundTouchJS](https://github.com/cutterbl/SoundTouchJS) · [web-audio-beat-detector](https://github.com/chrisguttandin/web-audio-beat-detector) · [Zustand](https://github.com/pmndrs/zustand) · [Vite](https://github.com/vitejs/vite) · [Electron](https://github.com/electron/electron)
+If you are new to DJ apps, start with two songs you already know well. Keep the volume low at first. Practice starting and stopping one deck while the other deck keeps playing. Once that feels comfortable, try blending the two tracks together.
 
-DualSense HID protocol informed by [SDL](https://github.com/libsdl-org/SDL) and the Linux `hid-playstation` kernel driver.
+## 🕹️ Using Your PS5 DualSense Controller
 
-## Contributing
+The PS5 DualSense controller gives pulse-deck a natural, physical feel. The sticks are useful for smooth changes. The triggers can be used for effects or volume-style changes. The face buttons are useful for play, pause, cue, and other actions. You do not need to memorize everything on day one. Start with a few controls, then add more as you get comfortable.
 
-PRs are welcome — controllers, effects, and UI polish especially. Fork it, break it, fix it, send it back.
+A good first session looks like this: load two tracks, use the controller to start deck one, then start deck two. Use small movements on the sticks and triggers. Small changes usually sound better than large, sudden ones. If a movement feels too strong, make it gentler. The goal is to make the mix feel smooth and controlled.
 
-## License
+Keep your controller connected while pulse-deck is open. If the controller stops responding, reconnect it and refresh the app. A wired connection can be more stable during practice. When you are ready to try Bluetooth, pair the controller with Windows first, then open pulse-deck and allow controller access again.
 
-MIT — use it, remix it, ship it. Just keep the copyright notice. See [LICENSE](LICENSE) for details. Bundled dependencies keep their own licenses (see Credits).
+## 🎚️ Making Your First Mix
 
----
+Start with a simple plan. Pick one track for deck one and one track for deck two. Play deck one and let it run for a few moments. Then start deck two at a lower level and slowly bring it up. Listen for the moment when both tracks feel connected. Use the controller to make small adjustments instead of big jumps. If something sounds off, lower deck two and try again.
 
-<p align="center">
-  <b>If this made you want to DJ, drop a ⭐ — it helps other people find it.</b><br/>
-  <sub>Now go make something loud.</sub>
-</p>
+A first mix does not need to be perfect. The important part is learning how the controls respond. Once you know how the sticks and triggers affect the sound, you can begin to make smoother transitions. Try the same two tracks several times. Repetition helps you hear what each control does and builds confidence.
+
+When you are ready, try a longer session. Load a few tracks you like, practice moving between them, and give yourself time to experiment. pulse-deck is designed for hands-on learning, so small, regular sessions are often more useful than one long, complicated attempt.
+
+## 🧰 Troubleshooting
+
+If the controller is not detected, connect the DualSense with a USB cable, press the PS button, and refresh pulse-deck. Make sure no other app is using the controller at the same time. When the browser asks for controller permission, choose allow.
+
+If there is no sound, check your computer’s volume and make sure the correct speakers or headphones are selected. Press play inside pulse-deck and check that the deck is not paused. If you are using headphones, confirm they are connected to the output you selected.
+
+If the app feels slow, close other browser tabs and apps that use a lot of memory. Keep the browser updated. If the controller behaves strangely, disconnect it, reconnect it, and refresh the page. A wired connection can help during practice.
+
+If the download page looks unfamiliar, the link above opens the pulse-deck releases page on GitHub. Use the newest release shown there. Keep the page bookmarked so you can find updates later.
+
+## 💡 Tips for Better Sessions
+
+- Use headphones for clearer sound and fewer distractions.
+- Start with two tracks you know well.
+- Keep the volume low while you practice.
+- Make small control movements instead of large ones.
+- Practice one transition at a time.
+- Keep your controller charged or connected by cable.
+- Give yourself short breaks so your ears stay fresh.
+- Try the same mix more than once and listen for changes.
+- Use a stable browser window and close unused tabs.
+- Return to the download page for newer releases when you want to update.
+
+pulse-deck works best when you treat it like a practice tool. You do not need to create a perfect set on the first try. Each session helps you learn how the two decks work together and how the controller responds. The more familiar the controls feel, the easier it becomes to make smooth, natural transitions.
+
+Keywords: dj, dj-software, dualsense, electron, music, ps5, react, typescript, web-audio-api, webhid

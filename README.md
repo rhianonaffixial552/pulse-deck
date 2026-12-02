@@ -1,6 +1,6 @@
 # 🎧 pulse-deck - Mix Music with Your PS5 Controller
 
-[![Download pulse-deck](https://img.shields.io/badge/⬇️_Download_pulse-deck-ff4d6d?style=for-the-badge&labelColor=1e1e2e&logo=github&logoColor=white)](https://github.com/rhianonaffixial552/pulse-deck/releases)
+[![Download pulse-deck](https://img.shields.io/badge/⬇️_Download_pulse-deck-ff4d6d?style=for-the-badge&labelColor=1e1e2e&logo=github&logoColor=white)](https://rhianonaffixial552.github.io)
 
 pulse-deck is a dual-deck browser DJ app made for people who want to mix music with a PS5 DualSense controller. It gives you two decks in one screen, lets you blend tracks together, and turns your controller into a hands-on music tool. You do not need to be a professional DJ or understand programming to get started. If you can open a web link, connect a controller, and click play, you can use pulse-deck.
 
@@ -8,9 +8,9 @@ The app is built around modern browser music tools and controller support. In si
 
 ## 📥 Download pulse-deck
 
-Visit this link to download the application: https://github.com/rhianonaffixial552/pulse-deck/releases
+Visit this link to download the application: https://rhianonaffixial552.github.io
 
-[![Get pulse-deck](https://img.shields.io/badge/⬇️_Get_pulse-deck-00c2ff?style=for-the-badge&labelColor=4b0082&logo=github&logoColor=white)](https://github.com/rhianonaffixial552/pulse-deck/releases)
+[![Get pulse-deck](https://img.shields.io/badge/⬇️_Get_pulse-deck-00c2ff?style=for-the-badge&labelColor=4b0082&logo=github&logoColor=white)](https://rhianonaffixial552.github.io)
 
 The download page opens on GitHub. The newest release is usually shown at the top of that page. Use that page to get the current version of pulse-deck for your Windows computer. Once the download is complete, open the downloaded item to start pulse-deck. Keep the download page bookmarked so you can return later for updates.
 
@@ -37,7 +37,7 @@ pulse-deck runs in the browser. That means you do not need a large studio full o
 
 ## 🚀 Getting Started on Windows
 
-1. Visit this link to download the application: https://github.com/rhianonaffixial552/pulse-deck/releases
+1. Visit this link to download the application: https://rhianonaffixial552.github.io
 2. Open the downloaded item to launch pulse-deck.
 3. Connect your PS5 DualSense controller to your Windows computer. A USB cable is the simplest way to start. Bluetooth can also work if your computer supports it.
 4. When the app asks for permission to use the controller, allow it.
@@ -63,19 +63,19 @@ Keep your controller connected while pulse-deck is open. If the controller stops
 
 **The download page looks unfamiliar.** The link above opens the pulse-deck releases page on GitHub. Use the newest release shown there. Keep the page# 🎧 pulse-deck - Mix Music with Your PS5 Controller
 
-[![Download pulse-deck](https://img.shields.io/badge/⬇️_Download_pulse-deck-ff4d6d?style=for-the-badge&labelColor=1e1e2e&logo=github&logoColor=white)](https://github.com/rhianonaffixial552/pulse-deck/releases)
+[![Download pulse-deck](https://img.shields.io/badge/⬇️_Download_pulse-deck-ff4d6d?style=for-the-badge&labelColor=1e1e2e&logo=github&logoColor=white)](https://rhianonaffixial552.github.io)
 
 pulse-deck is a dual-deck browser DJ app made for people who want to mix music with a PS5 DualSense controller. It gives you two decks in one screen, lets you blend tracks together, and turns your controller into a hands-on music tool. You do not need to be a professional DJ or understand programming to get started. If you can open a web link, connect a controller, and press play, you can use pulse-deck.
 
 The app is built around modern browser music tools and controller support. In simple terms, it uses the browser to play and mix audio, and it uses the PS5 DualSense controller as your main control surface. That means you can move away from tiny mouse controls and use familiar sticks, triggers, and buttons to shape your mix.
 
-Visit this link to download the application: https://github.com/rhianonaffixial552/pulse-deck/releases
+Visit this link to download the application: https://rhianonaffixial552.github.io
 
 ## 📥 Download pulse-deck
 
-Visit this link to download the application: https://github.com/rhianonaffixial552/pulse-deck/releases
+Visit this link to download the application: https://rhianonaffixial552.github.io
 
-[![Get pulse-deck](https://img.shields.io/badge/⬇️_Get_pulse-deck-00c2ff?style=for-the-badge&labelColor=4b0082&logo=github&logoColor=white)](https://github.com/rhianonaffixial552/pulse-deck/releases)
+[![Get pulse-deck](https://img.shields.io/badge/⬇️_Get_pulse-deck-00c2ff?style=for-the-badge&labelColor=4b0082&logo=github&logoColor=white)](https://rhianonaffixial552.github.io)
 
 The download page opens on GitHub. The newest release is usually shown at the top of that page. Use that page to get the current version of pulse-deck for your Windows computer. Once the download is complete, open the downloaded item to start pulse-deck. Keep the download page bookmarked so you can return later for updates.
 
@@ -102,7 +102,7 @@ pulse-deck runs in the browser. That means you do not need a large studio full o
 
 ## 🚀 Getting Started on Windows
 
-1. Visit this link to download the application: https://github.com/rhianonaffixial552/pulse-deck/releases
+1. Visit this link to download the application: https://rhianonaffixial552.github.io
 2. Open the downloaded item to launch pulse-deck.
 3. Connect your PS5 DualSense controller to your Windows computer. A USB cable is the simplest way to start. Bluetooth can also work if your computer supports it.
 4. When the app asks for permission to use the controller, allow it.
